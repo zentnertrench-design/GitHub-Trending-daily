@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "\ud83d\udd25 GitHub Trending \u2014 2026-12-31",
+    "period": "daily",
+    "top_repo": "0x0funky/agent-sprite-forge",
+    "repo_count": "11"
+  },
+  {
     "date": "2026-12-30",
     "title": "\ud83d\udd25 GitHub Trending \u2014 2026-12-30",
     "period": "daily",
