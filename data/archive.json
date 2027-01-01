@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "\ud83d\udd25 GitHub Trending \u2014 2027-01-01",
+    "period": "daily",
+    "top_repo": "physicsdolphin/nv-uefi-unlocker",
+    "repo_count": "15"
+  },
+  {
     "date": "2026-12-31",
     "title": "\ud83d\udd25 GitHub Trending \u2014 2026-12-31",
     "period": "daily",
